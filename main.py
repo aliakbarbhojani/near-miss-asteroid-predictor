@@ -1,6 +1,5 @@
 import os
 from datetime import date, timedelta
-import pandas as pd
 
 import requests
 from dotenv import load_dotenv
